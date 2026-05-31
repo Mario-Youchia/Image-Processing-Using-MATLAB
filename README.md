@@ -1,6 +1,6 @@
 # Image Processing Using MATLAB
 
-Image Processing Using MATLAB is a MATLAB-based image-processing project that analyzes grayscale image histograms and applies basic intensity transformations. The project uses the sample image `pout.tif` to examine histogram distribution, brightness shifting, contrast adjustment, and histogram equalization.
+Image Processing Using MATLAB is an image processing project based on MATLAB which deals with the analysis of gray scale image histogram and basic intensity transformations. This project uses the sample image of `pout.tif` to study the histogram distribution, brightness shifting, contrast adjustment and histogram equalization.
 
 ## Preview
 
@@ -22,26 +22,19 @@ The final part applies histogram equalization and compares the enhanced image, i
 
 ## Main Features
 
-* Reads and displays a grayscale image using MATLAB
-* Computes and visualizes image histograms
-* Applies brightness increase and decrease transformations
-* Plots output transforms for original, brightened, and darkened images
-* Applies contrast adjustment using `imadjust`
-* Applies histogram equalization using `histeq`
-* Compares original and enhanced images through histograms and transform plots
-* Organizes the outputs into MATLAB figure tabs for Part A, Part B, Part C, Part D, and an all-parts overview
+- Reads and displays a grayscale image using MATLAB
+- Computes and visualizes image histograms
+- Applies brightness increase and decrease transformations
+- Plots output transforms for original, brightened, and darkened images
+- Applies contrast adjustment using `imadjust`
+- Applies histogram equalization using `histeq`
+- Compares original and enhanced images through histograms and transform plots
 
 ## Technical Overview
 
-The script starts by loading the grayscale image `pout.tif`, then creates a MATLAB figure with multiple tabs. Each tab corresponds to one part of the analysis.
+The script loads the grayscale image, `pout.tif` and then creates a MATLAB figure with multiple tabs. One tab represents one part of the analysis.
 
-Part A displays the original image and its histogram.Part B creates brightened and darkened versions of the image and compares their histograms and output transforms.Part C applies contrast adjustment using `imadjust` and manually plots the corresponding piecewise intensity transform.Part D applies histogram equalization using `histeq` and plots the returned output transform.
-
-The main file for the project is:
-
-```text
-Image_Processing_Using_MATLAB.m
-```
+Part A displays the original image and the histogram of it. Part B generates brightened and darkened versions of the image and compares their histograms and output transforms. Part C uses `imadjust` for contrast adjustment and plots the piecewise intensity transform manually. Part D performs histogram equalization using `histeq` and plots the output transform returned by it.
 
 ## How to Run
 
@@ -54,8 +47,6 @@ Image_Processing_Using_MATLAB.m
 Image_Processing_Using_MATLAB
 ```
 
-5. MATLAB will open a figure window with tabs for the different parts of the image-processing analysis.
-
 ## Limitations
 
-The script is built around MATLAB's sample grayscale image `pout.tif`. It does not include an image-selection interface, batch processing, or support for comparing multiple external images. The analysis focuses on grayscale histogram processing and basic contrast/brightness transformations.
+The script is based on the MATLAB sample gray scale image, pout.tif. No image selection interface, no batch processing, no support for comparing multiple external images. The analysis is focused on gray scale histogram processing and basic contrast/brightness transformations.
